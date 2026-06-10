@@ -1,0 +1,52 @@
+{
+    "name": "jarir-ahmed/cache",
+    "description": "Framework-agnostic caching toolkit for PHP: PSR-16 + PSR-6, Redis/Memcached/APCu/File/PDO/tiered stores, tags, atomic locks, stampede protection, and HTTP caching (ETag/304, full-page).",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["cache", "psr-16", "psr-6", "redis", "memcached", "apcu", "http-cache", "etag", "tags", "lock"],
+    "authors": [
+        { "name": "Jarir Ahmed" }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "psr/simple-cache": "^2.0 || ^3.0",
+        "psr/cache": "^2.0 || ^3.0"
+    },
+    "require-dev": {
+        "nyholm/psr7": "^1.8",
+        "phpunit/phpunit": "^10.5 || ^11.0",
+        "psr/http-message": "^1.1 || ^2.0",
+        "psr/http-server-middleware": "^1.0"
+    },
+    "suggest": {
+        "ext-redis": "Faster native Redis driver (otherwise a built-in raw-socket RESP client is used).",
+        "ext-memcached": "Native Memcached driver (otherwise a built-in raw-socket text-protocol client is used).",
+        "ext-apcu": "In-memory shared cache for single-server setups.",
+        "ext-igbinary": "Compact/fast serialization for cached values.",
+        "psr/http-message": "Required for the HTTP caching layer (ETag/304, PageCache middleware).",
+        "psr/http-server-middleware": "Required for the PSR-15 CacheMiddleware.",
+        "illuminate/contracts": "Required only to use the Laravel Store bridge (Bridge\\LaravelStore)."
+    },
+    "provide": {
+        "psr/simple-cache-implementation": "3.0",
+        "psr/cache-implementation": "3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "JarirAhmed\\Cache\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "JarirAhmed\\Cache\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
