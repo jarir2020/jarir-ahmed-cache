@@ -43,7 +43,8 @@ CacheManager / Cache::create($config)  named stores + factory
 - [x] **P1 test** contract across every store; live Redis(6379)+Memcached(11211) — 108 pass, 10 skip (apcu)
 - [x] **P2** tags + locks + stampede single-flight — 119 pass
 - [x] **P3** HTTP caching (ETag/304, Cache-Control, PageCache, PSR-15) — 135 pass
-- [ ] **P4** bridges + README + CI + examples; git + Packagist
+- [x] **P4** bridges + README + CI + examples; git pushed + v1.0.0 tagged (Packagist submit pending)
+      repo: https://github.com/jarir2020/jarir-ahmed-cache
 
 ## Runtime (this machine)
 ext-redis ✓, ext-memcached ✓ (just installed), Redis :6379 ✓, Memcached :11211 ✓.

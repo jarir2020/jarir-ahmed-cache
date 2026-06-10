@@ -31,6 +31,13 @@
         "psr/simple-cache-implementation": "3.0",
         "psr/cache-implementation": "3.0"
     },
+    "extra": {
+        "nemesis": {
+            "providers": [
+                "JarirAhmed\\Cache\\Bridge\\NemesisServiceProvider"
+            ]
+        }
+    },
     "autoload": {
         "psr-4": {
             "JarirAhmed\\Cache\\": "src/"
